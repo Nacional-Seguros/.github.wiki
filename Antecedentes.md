@@ -4,6 +4,9 @@
 
 ![image](https://github.com/user-attachments/assets/30239cdc-be62-4fb4-bb16-8ff855ce08e7)
 
-## Póliza
 
 [APIE-TJ-000446-00-2024.pdf](https://github.com/user-attachments/files/16957173/APIE-TJ-000446-00-2024.pdf)
+
+[landing-proveedor.pdf](https://github.com/user-attachments/files/16957197/landing-proveedor.pdf)
+
+[requerimiento-landing-proveedor.pdf](https://github.com/user-attachments/files/16957198/requerimiento-landing-proveedor.pdf)
