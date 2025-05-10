@@ -99,7 +99,16 @@ Incluye:
 Desarrollo de Software & Hosting  
 📧 servisofts.srl@gmail.com  
 🌐 servisofts.com  
-📞 +591 75666929
+
+👤 Agente IA Servisofts.
+<img width='16px' src="https://github.com/user-attachments/assets/c9e5282a-7b81-4281-a47f-410a029941f0"/>
+[+591 78505744](https://wa.me/59178505744)
+
+👤 Ricardo Paz Demiquel.
+📞 [+591 75395848](https://wa.me/59175395848)
+
+👤 Roy Ruddy Paz Demiquel.
+📞 [+591 75666929](https://wa.me/59175666929)
 
 ---
 
