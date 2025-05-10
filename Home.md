@@ -21,6 +21,13 @@ Aquí encontrarás:
 
 ---
 
+### 🔧 Cotizaciones
+
+- [Emisión de Seguros](https://github.com/Nacional-Seguros/.github/wiki/Cotizacion-20240910)
+- [Solicitud de pagos al banco BNB](https://github.com/Nacional-Seguros/.github/wiki/Cotizacion-20250510)
+
+---
+
 Para cualquier sugerencia o aporte, no dudes en comunicarte con el equipo de desarrollo de Servisofts o el área de tecnología de Nacional Seguros.
 
 ¡Bienvenid@ y gracias por ser parte de esta colaboración! 🙌
