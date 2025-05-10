@@ -6,7 +6,7 @@
 
 ## Antecedentes
 
-Puedes ver cómo nos contactaron [aquí](https://github.com/Nacional-Seguros/.github/wiki/20240910-Antecedentes).
+Puedes ver cómo nos contactaron [aquí](https://github.com/Nacional-Seguros/.github/wiki/20250506-Antecedentes).
 
 ---
 
