@@ -27,7 +27,7 @@ Incluye:
 - Log de cambios en cuentas de abono
 
 > **Tiempo estimado:** 10 – 12 semanas  
-> **Costo:** USD **12,800**
+> **Costo:** USD **00,000**
 
 ---
 
@@ -41,8 +41,8 @@ Incluye:
 - Validaciones adicionales y logs históricos
 - Seguridad: validación por NESSUS sin vulnerabilidades críticas, altas ni medias
 
-> **Tiempo estimado:** 6 semanas  
-> **Costo:** USD **7,200**
+> **Tiempo estimado:** 0 semanas  
+> **Costo:** USD **0,000**
 
 ---
 
