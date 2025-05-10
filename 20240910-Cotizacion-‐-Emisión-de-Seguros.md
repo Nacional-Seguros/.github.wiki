@@ -10,7 +10,7 @@ Este desarrollo está pensado para facilitar el proceso de contratación de segu
 
 ## Antecedentes
 
-Puedes ver cómo nos contactaron [aquí](https://github.com/Nacional-Seguros/.github/wiki/Antecedentes).
+Puedes ver cómo nos contactaron [aquí](https://github.com/Nacional-Seguros/.github/wiki/20240910-Antecedentes).
 
 ## Presupuesto
 
