@@ -108,7 +108,7 @@ Desarrollo de Software & Hosting
  Ricardo Paz Demiquel. 
 📞 [+591 75395848](https://wa.me/59175395848)
 
-<img width='25px' src='https://avatars.githubusercontent.com/u/35882906?v=4' ></img>
+<img width='25px' src='https://avatars.githubusercontent.com/u/7370358?v=4' ></img>
  Roy Ruddy Paz Demiquel.
 📞 [+591 75666929](https://wa.me/59175666929)
 
