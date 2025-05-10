@@ -24,7 +24,7 @@ Aquí encontrarás:
 ### 🔧 Cotizaciones
 
 - [Emisión de Seguros](https://github.com/Nacional-Seguros/.github/wiki/Cotizacion-20240910)
-- [Solicitud de pagos al banco BNB](https://github.com/Nacional-Seguros/.github/wiki/Cotizacion-20250510)
+- [Sistema de Seguimiento de Pagos ](https://github.com/Nacional-Seguros/.github/wiki/Cotizacion-20250510)
 
 ---
 
