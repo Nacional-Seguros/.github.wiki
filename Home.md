@@ -1,4 +1,4 @@
-# 📘 Bienvenidos a la Wiki de Nacional Seguros x Servisofts SRL
+# 📘 Bienvenidos a la Wiki de Nacional Seguros junto a Servisofts SRL
 
 ¡Hola! 👋  
 Esta es la **wiki oficial de colaboración entre Nacional Seguros y Servisofts SRL**, creada como un espacio centralizado para la **documentación, información técnica, procesos de cotización y desarrollo de soluciones tecnológicas**.
