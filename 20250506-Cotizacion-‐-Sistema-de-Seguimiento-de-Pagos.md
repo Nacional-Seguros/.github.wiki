@@ -3,16 +3,16 @@
 **Fecha:** 10 de mayo de 2025  
 **Propuesta enviada por:** Servisofts SRL
 
+
+## Antecedentes
+
+Puedes ver cómo nos contactaron [aquí](https://github.com/Nacional-Seguros/.github/wiki/20240910-Antecedentes).
+
 ---
 
 ## 1. Información del Proyecto
 
 Se propone el desarrollo de una plataforma web empresarial para la gestión de pagos a terceros, con trazabilidad, aprobación jerárquica y generación automatizada de archivos e integraciones bancarias, conforme al documento de requerimientos entregado por Nacional Seguros.
-
-
-## Antecedentes
-
-Puedes ver cómo nos contactaron [aquí](https://github.com/Nacional-Seguros/.github/wiki/20240910-Antecedentes).
 
 ---
 
