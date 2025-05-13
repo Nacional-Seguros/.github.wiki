@@ -31,8 +31,7 @@ Incluye:
 - Seguridad básica: bloqueo por intentos, recaptcha, cambio periódico de contraseña
 - Log de cambios en cuentas de abono
 
-> **Tiempo estimado:** 10 – 12 semanas  
-> **Costo:** USD **00,000**
+
 
 ---
 
@@ -46,8 +45,7 @@ Incluye:
 - Validaciones adicionales y logs históricos
 - Seguridad: validación por NESSUS sin vulnerabilidades críticas, altas ni medias
 
-> **Tiempo estimado:** 0 semanas  
-> **Costo:** USD **0,000**
+
 
 ---
 
@@ -55,9 +53,9 @@ Incluye:
 
 | Fase         | Duración Estimada | Entregable                              |
 |--------------|-------------------|-----------------------------------------|
-| Fase 1 (MVP) | 10 – 12 semanas   | Sistema funcional sin integraciones     |
-| Fase 2       | 6 semanas         | Módulos de integración y reportes       |
-| QA y ajustes | 2 semanas         | Revisión, pruebas y ajustes finales     |
+| Etapa 1      | 10 – 12 semanas   | Sistema funcional sin integraciones     |
+| Etapa 2      | 6 semanas         | Módulos de integración y reportes       |
+| Etapa 3      | 2 semanas         | Revisión, pruebas y ajustes finales     |
 
 ---
 
@@ -74,26 +72,32 @@ Incluye:
 ## 5. Condiciones Comerciales
 
 - Forma de pago:
-  - 30% al inicio
-  - 40% al entregar MVP
-  - 30% al finalizar Release 2
-- Incluye 1 mes de soporte posterior a la entrega final
-- No incluye hosting, SSL ni licencias de software de terceros
-- Todos los montos están expresados en **USD**
+
+
+| Fase | Monto |
+|----|----|
+| Inicio de desarrollo  | 40.000 Bs   |
+| Inicio de Mes 2       | 40.000 Bs   |
+| Inicio de Mes 3       | 40.000 Bs   |
+| Inicio de Mes 4       | 40.000 Bs   |
+| Inicio de Mes 5       | 40.000 Bs   |
+| Fin del desarrollo    | 40.000 Bs   |
+
+* Costo Total:  240.000 Bs.
 
 ---
 
-## 6. Costo Total
 
-| Fase                    | Monto (USD) |
-|-------------------------|-------------|
-| Fase 1 (MVP)            | $00,000     |
-| Fase 2 (Integraciones)  | $00,000      |
-| **TOTAL**               | **$00,000** |
+## 7. Sitio Web
+
+![WhatsApp Image 2025-05-12 at 8 39 15 PM (2)](https://github.com/user-attachments/assets/596d6595-5c77-4f96-acce-53cd48098127)
+![WhatsApp Image 2025-05-12 at 8 39 15 PM (1)](https://github.com/user-attachments/assets/b12a3dad-e087-419c-9e15-d15c5c9d774d)
+![WhatsApp Image 2025-05-12 at 8 39 15 PM](https://github.com/user-attachments/assets/896b1fde-c1ad-42ca-9758-0a76374dd477)
+
 
 ---
 
-## 7. Datos de Contacto
+## 8. Datos de Contacto
 
 **Servisofts SRL**  
 Desarrollo de Software & Hosting  
