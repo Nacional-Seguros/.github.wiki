@@ -71,7 +71,7 @@ Incluye:
 
 ## 5. Condiciones Comerciales
 
-- Forma de pago:
+- Forma de pago facturados:
 
 
 | Fase | Monto |
