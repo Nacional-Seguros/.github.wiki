@@ -35,7 +35,6 @@ Respuesta NS: Los workflows se configuran por “Concepto de pago”, Cada conce
 4.  Por que un pago puede pasar directo a autorizacion gerencial sin pasar por autorización operativa? 
 
 
-<img width="858" alt="Screenshot 2025-05-10 at 1 58 18 AM" src="https://github.com/user-attachments/assets/774f49f9-991f-4386-ba0c-3bb2c6435eb6" />
 
 ![WhatsApp Image 2025-05-12 at 8 39 15 PM (2)](https://github.com/user-attachments/assets/774f49f9-991f-4386-ba0c-3bb2c6435eb6)
 
@@ -43,3 +42,10 @@ Respuesta NS: Los workflows se configuran por “Concepto de pago”, Cada conce
 ![WhatsApp Image 2025-05-12 at 8 39 15 PM](https://github.com/user-attachments/assets/5e06924f-9833-4a06-8819-97344d7dd2fe)
 ![WhatsApp Image 2025-05-12 at 8 39 14 PM (1)](https://github.com/user-attachments/assets/e45e5806-903a-45bc-ad20-d093c23148cf)
 ![WhatsApp Image 2025-05-12 at 8 39 14 PM](https://github.com/user-attachments/assets/9bd0e1fb-1b55-4304-b85b-166c05f9ec65)
+
+y otra duda mas, los workflow serán configurados para cada solicitud individual o se configuraran por concepto de pago o algún tipo de agrupación así no se hace todo el trabajo de registro de los confirmadores para cada solicitud de pago?
+
+[Sistema de Seguimiento de Pagos v2-2.pdf](https://github.com/user-attachments/files/20179516/Sistema.de.Seguimiento.de.Pagos.v2-2.pdf)
+
+[Diccionario datos-Abono automático.xlsx](https://github.com/user-attachments/files/20179518/Diccionario.datos-Abono.automatico.xlsx)
+
