@@ -95,6 +95,10 @@ Incluye:
 
 ![WhatsApp Image 2025-05-12 at 8 39 15 PM (1)](https://github.com/user-attachments/assets/b12a3dad-e087-419c-9e15-d15c5c9d774d)
 ![Image 2025-05-12 at 8 39 15 PM](https://github.com/user-attachments/assets/896b1fde-c1ad-42ca-9758-0a76374dd477)
+![Screenshot from 2025-05-13 00-19-44](https://github.com/user-attachments/assets/24749430-f5a1-4ec1-a652-2847d2e35b76)
+![Screenshot from 2025-05-13 00-19-53](https://github.com/user-attachments/assets/04900794-4b88-455c-ad9d-6218287f89af)
+![Screenshot from 2025-05-13 00-20-01](https://github.com/user-attachments/assets/d662811d-f3bc-4a9b-9686-e7cae8eb5693)
+![Screenshot from 2025-05-13 00-20-15](https://github.com/user-attachments/assets/688b345c-5417-4690-98f7-be66fc26b07b)
 
 
 ---
