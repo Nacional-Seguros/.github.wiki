@@ -91,8 +91,10 @@ Incluye:
 ## 7. Sitio Web
 
 ![WhatsApp Image 2025-05-12 at 8 39 15 PM (2)](https://github.com/user-attachments/assets/596d6595-5c77-4f96-acce-53cd48098127)
+![Screenshot from 2025-05-12 23-32-54](https://github.com/user-attachments/assets/08223492-f478-4e27-8846-7337aa74ff1c)
+
 ![WhatsApp Image 2025-05-12 at 8 39 15 PM (1)](https://github.com/user-attachments/assets/b12a3dad-e087-419c-9e15-d15c5c9d774d)
-![WhatsApp Image 2025-05-12 at 8 39 15 PM](https://github.com/user-attachments/assets/896b1fde-c1ad-42ca-9758-0a76374dd477)
+![Image 2025-05-12 at 8 39 15 PM](https://github.com/user-attachments/assets/896b1fde-c1ad-42ca-9758-0a76374dd477)
 
 
 ---
