@@ -35,6 +35,8 @@ Respuesta NS: Los workflows se configuran por “Concepto de pago”, Cada conce
 4.  Por que un pago puede pasar directo a autorizacion gerencial sin pasar por autorización operativa? 
 
 
+<img width="858" alt="Screenshot 2025-05-10 at 1 58 18 AM" src="https://github.com/user-attachments/assets/774f49f9-991f-4386-ba0c-3bb2c6435eb6" />
+
 ![WhatsApp Image 2025-05-12 at 8 39 15 PM (2)](https://github.com/user-attachments/assets/774f49f9-991f-4386-ba0c-3bb2c6435eb6)
 
 ![WhatsApp Image 2025-05-12 at 8 39 15 PM (1)](https://github.com/user-attachments/assets/82c8605a-ed1d-43bb-8819-6b3776fc4658)
