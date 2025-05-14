@@ -12,7 +12,7 @@ Puedes ver cómo nos contactaron [aquí](https://github.com/Nacional-Seguros/.gi
 
 ## 1. Información del Proyecto
 
-Se propone el desarrollo de una plataforma web empresarial para la gestión de pagos a terceros, con trazabilidad, aprobación jerárquica y generación automatizada de archivos e integraciones bancarias, conforme al documento de requerimientos entregado por Nacional Seguros.
+Se propone el desarrollo de una plataforma web empresarial para la gestión de pagos a terceros, con trazabilidad, aprobación jerárquica, generación automatizada de archivos e integraciones bancarias, conforme al documento de requerimientos entregado por Nacional Seguros.
 
 ---
 
