@@ -94,7 +94,7 @@ Todos los pagos son facturados con la empresa :
 
 ---
 
-6. Justificación del Presupuesto
+## 6. Justificación del Presupuesto
 
 El costo total incluye:
 
