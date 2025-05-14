@@ -86,6 +86,7 @@ Total: 20 Semanas.
 | Fin del desarrollo    | 35.000 Bs   |
 
 Todos los pagos son facturados con la empresa :
+
 - NIT: 454561021
 - RS:  SERVISOFTS SRL
 
