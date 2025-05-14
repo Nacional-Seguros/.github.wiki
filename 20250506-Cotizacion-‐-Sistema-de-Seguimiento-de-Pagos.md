@@ -57,7 +57,9 @@ Incluye:
 | Etapa 2      | 6 semanas         | Módulos de integración y reportes       |
 | Etapa 3      | 2 semanas         | Revisión, pruebas y ajustes finales     |
 
+ 
 Total: 20 Semanas.
+
 ---
 
 ## 4. Entregables
