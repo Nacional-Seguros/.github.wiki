@@ -71,19 +71,22 @@ Incluye:
 
 ## 5. Condiciones Comerciales
 
-- Forma de pago facturados:
-
+- Forma de pago: 
 
 | Fase | Monto |
 |----|----|
-| Inicio de desarrollo  | 40.000 Bs   |
-| Inicio de Mes 2       | 40.000 Bs   |
-| Inicio de Mes 3       | 40.000 Bs   |
-| Inicio de Mes 4       | 40.000 Bs   |
-| Inicio de Mes 5       | 40.000 Bs   |
-| Fin del desarrollo    | 40.000 Bs   |
+| Inicio de desarrollo  | 35.000 Bs   |
+| Inicio de Mes 2       | 35.000 Bs   |
+| Inicio de Mes 3       | 35.000 Bs   |
+| Inicio de Mes 4       | 35.000 Bs   |
+| Inicio de Mes 5       | 35.000 Bs   |
+| Fin del desarrollo    | 35.000 Bs   |
 
-* Costo Total:  240.000 Bs.
+Todos los pagos son facturados con la empresa :
+NIT: 454561021
+RS:  SERVISOFTS SRL
+
+* Costo Total:  210.000 Bs.
 
 ---
 
