@@ -24,7 +24,7 @@ Aquí encontrarás:
 ### 🔧 Cotizaciones
 
 - [Emisión de Seguros](https://github.com/Nacional-Seguros/.github/wiki/20240910-Cotizacion-%E2%80%90-Emisi%C3%B3n-de-Seguros)
-- [Sistema de Seguimiento de Pagos ](https://github.com/Nacional-Seguros/.github/wiki/Cotizacion-20250510)
+- [Sistema de Seguimiento de Pagos ](https://github.com/Nacional-Seguros/.github/wiki/20250506-Cotizacion-%E2%80%90-Sistema-de-Seguimiento-de-Pagos)
 
 ---
 
