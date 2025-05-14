@@ -94,6 +94,27 @@ Todos los pagos son facturados con la empresa :
 
 ---
 
+6. Justificación del Presupuesto
+
+El costo total incluye:
+
+Análisis, planificación y diseño de arquitectura personalizada.
+
+Desarrollo Java profesional, siguiendo buenas prácticas y estándares corporativos.
+
+Diseño UX/UI moderno, enfocado en la usabilidad del equipo de Nacional Seguros.
+
+Gestión de proyecto, reuniones semanales y ajustes iterativos en función de feedback.
+
+Documentación funcional y técnica completa.
+
+Seguridad y pruebas exhaustivas, incluyendo auditoría por herramientas como Nessus.
+
+Automatización del despliegue con Docker, permitiendo fácil integración a infraestructura propia.
+
+Acompañamiento post-desarrollo, soporte técnico para instalación y capacitación inicial.
+
+El monto cubre el trabajo de un equipo completo: analista funcional, diseñador, desarrolladores backend y frontend, QA tester y líder técnico, además de los costos operativos asociados.
 
 ## 7. Sitio Web
 
